@@ -15,8 +15,8 @@ int main() {
     cout << "address of j = " << &j << endl;
 
    
-    i = 100;
-    j = 200;
+    i = 35;
+    j = 43;
 
     cout << "\nStep 2:" << endl;
     cout << "i = " << i << endl;
@@ -33,16 +33,17 @@ int main() {
 
     int* ptr_to_int = &i;
 
-    cout << "\nStep 4:" << endl;
+    cout << "\nStep 4: For i address" << endl;
     cout << "ptr_to_int = " << ptr_to_int << endl;
-    cout << "dereferenced ptr_to_int = " << *ptr_to_int << endl;
+    cout << "dereferenced ptr_to_int = " << (*ptr_to_int) << endl;
 
    
     ptr_to_int = &j;
 
-    cout << "\nStep 5:" << endl;
+    cout << "\nStep 4 : For J address" << endl;
     cout << "ptr_to_int = " << ptr_to_int << endl;
     cout << "dereferenced ptr_to_int = " << *ptr_to_int << endl;
 
     return 0;
 }
+
